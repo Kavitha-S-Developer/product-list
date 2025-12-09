@@ -1,0 +1,219 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+#navbar {
+ display: flex;
+ padding:20px 0px;
+ justify-content: space-around;
+ align-items: center;
+  
+  background: black;
+}
+.navbar .navbar-brand {
+  font-size: 25px;
+  font-weight: 800;
+  color: rgb(30, 202, 67) !important;
+}
+.navbar-nav{
+    display: flex;
+    justify-content: space-around;
+    gap:10px;
+    
+}
+#navbarSupportedContent{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap:20px;
+}
+#navbarSupportedContent a {
+  color: white;
+  border-bottom: 2px solid transparent;
+
+}
+#navbarSupportedContent a:hover {
+  border-bottom: 2px solid rgb(30, 202, 67);
+}
+#navbarSupportedContent button {
+  background: rgb(30, 202, 67);
+  width: 5rem;
+  border-radius: 15px;
+  padding:7px;
+}
+a{
+      text-decoration: none;
+}
+.start{
+     background-color: rgb(30, 202, 67) !important;
+     border-radius: 15px;
+  padding:7px;
+}
+
+section {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#home {
+  background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.4)),
+    url(bgspice.jpg);
+  background-size: cover;
+  background-position: center;
+  flex-direction: column;
+}
+#home h1 {
+  font-size: 100px;
+  color: white;
+  letter-spacing: 3px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  text-shadow: 0px 1px 0px #ccc, 0px 2px 0px #ccc, 0px 3px 0px #ccc,
+    0px 4px 0px #ccc, 0px 5px 0px #ccc;
+}
+#home p {
+  font-size: 20px;
+  color: white;
+}
+#home .input-group {
+  width: 40%;
+  height: 45px;
+}
+.signin {
+  background: rgb(30, 202, 67) !important;
+  color: white;
+  box-shadow: 2px 4px 5px rgba(0, 0, 0, 0.3);
+}
+#about {
+  background-color: rgb(210, 62, 99);
+  color: white;
+  padding-bottom: 10px;
+}
+#about h1 {
+  font-weight: 500;
+  font-size: 50px;
+  text-align: justify;
+}
+.about{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+.about-text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#product {
+  background-color: #e5e5e5;
+  padding: 30px;
+}
+#product h1 {
+  font-size: 50px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+#product img {
+  width: 250px;
+  height: 200px;
+  object-fit: cover;
+}
+.card {
+  width: 250px;
+  height: 300px;
+  background-color: #e5e5e5 !important;
+  border: none !important;
+  box-shadow: 15px 20px 20px rgba(0, 0, 0, 0.3), inset 4px 4px 10px white;
+  border-radius: 20px;
+  overflow: hidden;
+
+  margin: 20px 60px;
+  transition: 0.2s;
+  place-self: center;
+}
+.card:hover {
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3), inset -4px -4px 10px white;
+}
+.cards{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+.card img {
+  object-fit: cover;
+  object-position: center center;
+}
+#contact input {
+  margin: 10px 0px;
+}
+#contact img {
+  height: 100%;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  padding: 5px 30px;
+}
+#contact textarea {
+  margin: 10px 0px;
+}
+footer {
+  width: 100%;
+  height: 80px;
+  background-color: rgba(0, 0, 0, 0.8);
+  text-align: center;
+  color: white;
+}
+.divcontact {
+ display: flex;
+ justify-content: space-around;
+ align-items: center;
+}
+.contact-image {
+  padding: 30px;
+  width: 650px;
+}
+.contact-text{
+    width:650px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding:15px 30px;
+}
+.seal {
+  text-align: center;
+  padding: 30px;
+}
+input,textarea{
+  padding:10px 25px;
+}
+.form-div button{
+  padding:8px 15px;
+  background-color: antiquewhite;
+  font-size: 15px;
+  font-weight: bold;
+}
+footer{
+  padding-top: 20px;
+  font-size: larger;
+}
+.card h5{
+  text-align: center;
+  font-size: 20px;
+}
+.card button{
+  margin:5px 70px;
+  padding:5px 10px;
+  border-radius: 5px;
+background: rgb(30, 202, 67);
+color: white;
+
+}
